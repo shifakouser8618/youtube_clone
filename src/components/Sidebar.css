@@ -1,0 +1,28 @@
+.sidebar {
+  min-width: 200px;
+  height: calc(100vh - 56px); /* Adjust for navbar height */
+  position: sticky;
+  top: 56px;
+  background-color: #f8f9fa;
+  padding-top: 10px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+  font-size: 0.95rem;
+}
+
+.sidebar a:hover {
+  background-color: #f0f0f0;
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}

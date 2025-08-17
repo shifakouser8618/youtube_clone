@@ -1,0 +1,20 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar form input {
+  min-width: 250px;
+}
+
+@media (max-width: 576px) {
+  .navbar form input {
+    min-width: 150px;
+  }
+}

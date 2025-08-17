@@ -11,3 +11,9 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+body[data-theme="dark"] {
+  background: #0f1724;
+  color: #e6eef8;
+}
+body[data-theme="dark"] .navbar { background: #071024 !important; }
+body[data-theme="dark"] .sidebar { background: #071024; color: #cfe6ff; }
